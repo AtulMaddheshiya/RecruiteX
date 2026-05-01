@@ -1,0 +1,61 @@
+/* /* html{
+    font-size: 62.5%;
+} */
+.input-field{
+    padding: 1rem;
+    margin-bottom: 0.4rem;
+    border: none;
+}
+.fa-solid{
+    padding: 1remm;
+    font-size: 2rem;
+    
+}
+/* .input-group{
+    background-color: white;
+   
+    padding: 1rem;
+   
+    box-shadow: inset 0px 0px 8px rgb(215, 213, 213);
+   
+} */
+.input-group-prepend{
+    background-color: rgb(227, 223, 223);
+    padding: 0.5rem;
+}
+.input-group-text{
+    background-color:rgb(227, 223, 223);
+    color: #838aff;
+    
+}
+input::placeholder{
+font-size: 1.5rem;
+color: rgb(163, 160, 160) !important;
+}
+.icon-container{
+justify-content: center;
+margin-top: 3rem;
+font-size: 2rem;
+display: flex;
+gap: 3rem;
+color: #6174d4;
+}
+input[type="submit"] {
+background-color: #e0e9f4;
+font-weight: 500;
+color:  #838aff;
+font-weight: 700;
+;
+}
+input[type="file"]{
+font-size: 1.5rem;
+color: gray;
+}
+.form-control{
+padding: 1.4rem;
+}
+.form-control:focus {
+outline: none;
+border-color: #ccc; /* Change border color */
+box-shadow: none; /* Remove any shadow */
+} */

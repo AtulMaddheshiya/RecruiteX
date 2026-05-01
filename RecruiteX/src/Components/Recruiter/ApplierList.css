@@ -1,0 +1,81 @@
+/* ApplierList.css */
+
+.applier-list-container {
+    margin: 20px auto;
+    max-width: 1200px;
+    padding: 40px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+  }
+  
+  .title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #0056b3;
+    font-weight: bold;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  
+  .applier-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid #0056b3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+  
+  .applier-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .applicant-name {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #0056b3;
+    font-weight: bold;
+  }
+  
+  p {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #333;
+  }
+  
+  .status {
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+  
+  .status.pending {
+    background-color: #ffcc00;
+    color: #333;
+  }
+  
+  .status.reviewed {
+    background-color: #17a2b8;
+    color: #fff;
+  }
+  
+  .status.accepted {
+    background-color: #28a745;
+    color: #fff;
+  }
+  
+  /* Advanced media query for responsiveness */
+  @media (max-width: 768px) {
+    .card-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

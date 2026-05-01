@@ -1,0 +1,62 @@
+/* .input-field{
+    padding: 1rem;
+    margin-bottom: 0.4rem;
+    border: none;
+}
+.fa-solid{
+    padding: 1remm;
+    font-size: 2rem;
+    
+}
+.input-group{
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    border: none;
+    box-shadow: inset 0px 0px 8px rgb(215, 213, 213);
+   
+}
+.input-group-text{
+    background-color: white;
+    
+}
+input::placeholder{
+font-size: 1.5rem;
+color: rgb(163, 160, 160) !important;
+}
+.icon-container{
+justify-content: center;
+margin-top: 3rem;
+font-size: 2rem;
+display: flex;
+gap: 3rem;
+color: #273238;
+}
+input[type="submit"] {
+background-color: #273238;
+font-weight: 500;
+color: #8ee1e9;
+font-weight: 700;
+border-radius: 1rem;
+}
+.input-group-text{
+color: rgb(190, 189, 189);
+}
+
+.form-control:focus {
+outline: none;
+border-color: #ccc; /* Change border color */
+box-shadow: none; /* Remove any shadow */
+}
+.col-auto:hover{
+color: #8ee1e9;
+border:1px solid #8ee1e9;
+border-radius: 1rem;
+}
+.form-box{
+border:1px solid #8ee1e9;
+}
+a{
+
+color: #8ee1e9;
+} */
